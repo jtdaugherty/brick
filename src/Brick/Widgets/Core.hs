@@ -181,7 +181,8 @@ withBorderStyle bs p = Widget (hSize p) (vSize p) $
     withReaderT (ctxBorderStyleL .~ bs) (render p)
 
 -- | When rendering the specified widget, draw any borders dynamically
--- so that they connect with each other when they're adjacent.
+-- so that they connect with each other when they're adjacent. Note that
+-- they will only connect when their attributes match exactly.
 joinBorders :: Widget n -> Widget n
 joinBorders p = Widget (hSize p) (vSize p) $
     withReaderT (ctxDynBordersL .~ True) (render p)
