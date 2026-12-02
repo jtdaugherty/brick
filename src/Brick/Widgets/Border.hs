@@ -1,8 +1,12 @@
 {-# LANGUAGE OverloadedStrings #-}
 -- | This module provides border widgets: vertical borders, horizontal
 -- borders, and a box border wrapper widget. All functions in this
--- module use the rendering context's active 'BorderStyle'; to change
--- the 'BorderStyle', use 'withBorderStyle'.
+-- module use the rendering context's active 'BorderStyle';
+-- to change the 'BorderStyle', use 'withBorderStyle'. These
+-- borders also work with Brick's dynamic borders feature;
+-- for details, see 'Brick.Widgets.Core.joinBorders',
+-- 'Brick.Widgets.Core.freezeBorders', and
+-- 'Brick.Widgets.Core.separateBorders'.
 module Brick.Widgets.Border
   ( -- * Border wrapper
     border
